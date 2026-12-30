@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f2ec" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22><rect width=%2240%22 height=%2240%22 rx=%2213%22 fill=%22%23ff7895%22/><text x=%2220%22 y=%2228%22 text-anchor=%22middle%22 font-size=%2226%22 font-family=%22sans-serif%22 font-weight=%22bold%22 fill=%22white%22>j!</text></svg>" />
+  <title>Jelly Jolt — squish, stretch, tear!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Jelly Jolt home"><span class="brand-mark">j!</span><span>jelly<span class="brand-jolt">jolt</span></span></a>
+      <div class="top-note"><span class="live-dot"></span> YOUR VERY OWN JELLY LAB</div>
+      <button class="sound-button" id="soundToggle" aria-label="Toggle sound" title="Toggle sound">♫ <span>Sound on</span></button>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow"><span>✦</span> THE SQUISHY SIDE OF SCIENCE</div>
+      <h1>Give it a <span>good wobble.</span></h1>
+      <p>Pick a pal, then poke, pull, and stretch their jiggly little world.</p>
+    </section>
+
+    <section class="game-layout" aria-label="Jelly physics game">
+      <aside class="mold-panel">
+        <div class="section-heading"><div><span class="step">01</span><h2>Pick your pal</h2></div><span class="tiny-star">✳</span></div>
+        <div class="mold-grid" id="moldGrid" role="group" aria-label="Choose a jelly mold"></div>
+        <div class="tip-card"><span class="tip-icon">☝️</span><div><strong>Little tip</strong><p>Grab the jelly and pull. Pull <em>really</em> far to make a tear!</p></div></div>
+        <div class="maker-note"><span>✦</span> HAND-POURED WITH EXTRA WOBBLE</div>
+      </aside>
+
+      <section class="play-panel" aria-label="Play area">
+        <div class="play-toolbar"><div class="now-playing"><span class="status-pip"></span><span id="currentName">Daisy the dog</span><span class="mood-tag" id="moodTag">feeling wiggly</span></div><button class="icon-button" id="resetButton" aria-label="Reset jelly" title="Reset jelly">↻</button></div>
+        <div class="canvas-wrap" id="canvasWrap">
+          <div class="canvas-decoration decor-one">✳</div><div class="canvas-decoration decor-two">✦</div><div class="canvas-decoration decor-three">·</div>
+          <canvas id="gameCanvas" aria-label="Interactive soft-body jelly. Drag it to stretch, or pull hard to tear it."></canvas>
+          <div class="canvas-hint" id="canvasHint"><span class="hint-hand">↗</span> GRAB &amp; WIGGLE</div>
+          <div class="tear-pop" id="tearPop">SQUISH! <span>✦</span></div>
+        </div>
+        <div class="play-footer"><div class="stats"><span class="stat-icon">♡</span><span><b id="tearCount">0</b> <span id="tearLabel">tears</span></span><i></i><span class="wiggle-meter"><b>WIGGLE</b><span class="meter-track"><span id="wiggleFill"></span></span></span></div><button class="poke-button" id="pokeButton"><span>✦</span> Give a poke</button></div>
+      </section>
+    </section>
+    <footer><span>Made for curious fingers <b>♥</b></span><span>NO JELLIES WERE HARMED (MUCH)</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
